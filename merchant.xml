@@ -7,10 +7,10 @@
 
     <item>
       <g:id>DEMO-001</g:id>
-      <g:title><![CDATA[Pintura látex blanca interior 1 galón]]></g:title>
+      <g:title><![CDATA[Pintura Vinimex de 19 litros]]></g:title>
       <g:description><![CDATA[Pintura de alta calidad para interiores, fácil aplicación y secado rápido.]]></g:description>
-      <g:link>https://example.com/producto/demo-001</g:link>
-      <g:image_link>https://picsum.photos/seed/DEMO-001/600/600</g:image_link>
+      <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-19-litros</g:link>
+      <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>89.90 PEN</g:price>
       <g:condition>new</g:condition>
@@ -19,10 +19,10 @@
 
     <item>
       <g:id>DEMO-002</g:id>
-      <g:title><![CDATA[Esmalte sintético rojo brillante]]></g:title>
+      <g:title><![CDATA[Pintura Vinimex ultralavable 4 litros]]></g:title>
       <g:description><![CDATA[Esmalte resistente para superficies metálicas e interiores.]]></g:description>
-      <g:link>https://example.com/producto/demo-002</g:link>
-      <g:image_link>https://picsum.photos/seed/DEMO-002/600/600</g:image_link>
+      <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-4-litros</g:link>
+      <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>57.50 PEN</g:price>
       <g:condition>new</g:condition>
@@ -31,10 +31,10 @@
 
     <item>
       <g:id>DEMO-003</g:id>
-      <g:title><![CDATA[Barniz protector transparente]]></g:title>
+      <g:title><![CDATA[Pintura Vinimex ultralavable 1 litro]]></g:title>
       <g:description><![CDATA[Barniz acrílico transparente con acabado brillante para madera.]]></g:description>
-      <g:link>https://example.com/producto/demo-003</g:link>
-      <g:image_link>https://picsum.photos/seed/DEMO-003/600/600</g:image_link>
+      <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-1-litro</g:link>
+      <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
       <g:availability>out of stock</g:availability>
       <g:price>42.00 PEN</g:price>
       <g:condition>new</g:condition>
