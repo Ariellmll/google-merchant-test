@@ -12,9 +12,9 @@
       <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-19-litros</g:link>
       <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>89.90 PEN</g:price>
+      <g:price>4799 MXN</g:price>
       <g:condition>new</g:condition>
-      <g:brand>DemoBrand</g:brand>
+      <g:brand>Vinilicas</g:brand>
     </item>
 
     <item>
@@ -24,21 +24,9 @@
       <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-4-litros</g:link>
       <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>57.50 PEN</g:price>
+      <g:price>1136 MXN</g:price>
       <g:condition>new</g:condition>
-      <g:brand>DemoBrand</g:brand>
-    </item>
-
-    <item>
-      <g:id>DEMO-003</g:id>
-      <g:title><![CDATA[Pintura Vinimex ultralavable 1 litro]]></g:title>
-      <g:description><![CDATA[Barniz acrílico transparente con acabado brillante para madera.]]></g:description>
-      <g:link>https://www.comex.com.mx/vinilicas/vinimex-total-ultralavable-1-litro</g:link>
-      <g:image_link>https://repositoriomdm.blob.core.windows.net/img500x500/ultralavable/ultralavable-4L.webp</g:image_link>
-      <g:availability>out of stock</g:availability>
-      <g:price>42.00 PEN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>DemoBrand</g:brand>
+      <g:brand>Vinilicas</g:brand>
     </item>
 
   </channel>
